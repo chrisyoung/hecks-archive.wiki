@@ -1,3 +1,16 @@
+# Why we need domains
+We need to organize our thoughts to become faster the more we understand, not slower.
+
+# Domain Driven Design
+[Domain Driven Design](http://domainlanguage.com/ddd/reference/)
+
+# Hexagonal Architecture
+[Hexagonal Architecture](http://alistair.cockburn.us/Hexagonal+architecture)
+
+# Domain Driven Hexagons (of pure love)
+* Domains make it meaningful (Business Language is self sustaining and resolvable)
+* Hexagons make it portable and pluggable (think containers).
+
 # Hecks Databases
 Hexagonal architecture moves the domain to the center of your programming world.  This means that how you persist the data can be an afterthought.  Once a domain is well tested and in-line with your product vision, you can adapt your database to the Domain.  Hecks makes it fairly easy to use Active Record to connect to your database.
 
