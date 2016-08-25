@@ -1,4 +1,4 @@
-# Why we need domains
+# Why We Need Domains
 We need to organize our thoughts to become faster the more we understand, not slower.
 
 # Domain Driven Design
