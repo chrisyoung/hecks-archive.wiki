@@ -12,20 +12,70 @@ Okay, add onions.
 Will that be all?
 Yes, thanks.
 
-That is not bullshit.  That is all about > Pizza.  
-
-
-
-
+That is not bullshit.  That is all about Pizza.  
 
 ## You're Diving me Crazy!
 
+Collaborate with Domain experts to develop and model a common language that describes business processes in non ambiguous manner.  
 
+Work with people who know their shit to build software that is helpful.
 
-Code < Developer > <Business> Real World
+In this case I will be the pizza domain expert.  I have made pizza, I have eaten pizza, I have purchased pizza, I have burned the shit out of the roof of my mouth with pizza, etc.
 
+* A pizza has a name, like "Hawaiian"
+* A pizza has many toppings, like, "Pineapple", "Ham", and "Onion"
+* A added topping has a price, like, $1
+* A pizza has a price, like, $10
 
+In the interest of keeping the most simple of domains so that the surrounding detail of hexagonal architecture can be more clearly understood without getting confounded with the Domain.  That being said, here is an even simpler description of a pizza
 
+* A pizza has a name, like "Hawaiaan"
+* A pizza has many toppings
+* A topping has a name, like "Pepperoni"
+
+Here's how we could draw that in UML:
+     ┌─────────┐
+     │  Pizza  │ 
+     │  -----  │ 
+     │   Name  │ 
+     └─────────┘ 
+          *     
+          ┃     
+          ▼     
+     ┌─────────┐ 
+     │ Topping │ 
+     │ ------- │ 
+     │  Name   │
+     └─────────┘
+
+## Jargon
+Here's some further things we can say from a DDD Perspective:
+
+* A pizza is an entity
+* A topping is a value object
+* A pizza is an aggregate head
+
+We could draw that like this:
+```
+          ┌─────Pizzas Aggregate──┐ 
+          │                       │ 
+          │       ┌────────┐      │ 
+          │       │  Pizza │      │ 
+          │  ◎────│  ----- │      │ 
+          │       │  Name  │      │ 
+          │       └────────┘      │ 
+          │            *          │ 
+          │            ┃          │ 
+          │            ▼          │ 
+          │       ┌───── ───┐     │ 
+          │       │ Topping │     │ 
+          │       │ ------- │     │ 
+          │       │ Name    │     │ 
+          │       └─────────┘     │ 
+          │                       │ 
+          └───────────────────────┘ 
+                  ◎── = Aggregate Head
+```
 
 # Domain Driven Design
 [Domain Driven Design](http://domainlanguage.com/ddd/reference/)
