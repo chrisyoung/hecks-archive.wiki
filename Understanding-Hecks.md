@@ -1,3 +1,8 @@
+# Why?
+Hecks is for people who want to Work with people who know their shit to build software that is helpful.
+
+In other words: Collaborate with Domain experts to develop and model a common language that describes business processes in non ambiguous manner.
+
 # Common Vernacular
 
 I wish good ideas didn't have names.  As soon as we hear a name we think, "that's probably bullshit".  Or it's "too hard".  But no matter what we think about a good idea it is still a good idea. "Pizza", for instance, is a good idea.  Here's the way I might talk about a pizza and I bet you might too:
@@ -88,6 +93,10 @@ We could draw that like this:
           └───────────────────────┘ 
                   ◎── = Aggregate Head
 ```
+
+And from a hexagonal mindset:
+
+* A hexagon wraps the domain 
 
 # Domain Driven Design
 [Domain Driven Design](http://domainlanguage.com/ddd/reference/)
