@@ -206,6 +206,8 @@ end
 ### Validations
   This adapter will provide a client with human friendly feedback when trying to call commands
 ## Driven Adapters
+### Events
+  Clients can listen to this port and respond to important domain events like aggreagate lifecycle changes
 ### SQL
   Implemented with Active Record, this adapter allows you to persist your aggregates to a SQL database
 ### CouchDB
