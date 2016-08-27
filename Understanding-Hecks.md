@@ -201,14 +201,8 @@ end
 ## Driving Adapters
 ### HTTP
   An http server that provides CRUD access to your Heckson modules.
-### JSON
-  An http server that provides CRUD access to your Heckson modules.
-### Validations
-  This adapter will provide a client with human friendly feedback when trying to call commands
 ## Driven Adapters
 ### Events
   Clients can listen to this port and respond to important domain events like aggreagate lifecycle changes
 ### SQL
   Implemented with Active Record, this adapter allows you to persist your aggregates to a SQL database
-### CouchDB
-  An object store adapter.  Save your aggregates as object graphs
