@@ -1,5 +1,31 @@
-# Why We Need Domains
-We need to organize our thoughts to become faster the more we understand, not slower.
+# Common Vernacular
+
+I wish good ideas didn't have names.  As soon as we hear a name we think, "that's probably bullshit".  Or it's "too hard".  But no matter what we think about a good idea it is still a good idea. "Pizza", for instance, is a good idea.  Here's the way I might talk about a pizza and I bet you might too:
+
+I would like to order a pizza with pineaple and ham
+We have a Hawaiian pizza with those toppings, would you like that?
+What does that cost?
+$10.00
+Can I add Onion to that?
+Sure, toppings are $1 extra.
+Okay, add onions.
+Will that be all?
+Yes, thanks.
+
+That is not bullshit.  That is all about > Pizza.  
+
+
+
+
+
+## You're Diving me Crazy!
+
+
+
+Code < Developer > <Business> Real World
+
+
+
 
 # Domain Driven Design
 [Domain Driven Design](http://domainlanguage.com/ddd/reference/)
