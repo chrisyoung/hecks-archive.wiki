@@ -94,9 +94,42 @@ We could draw that like this:
                   ◎── = Aggregate Head
 ```
 
-And from a hexagonal mindset:
+* A hexagon wraps the domain
 
-* A hexagon wraps the domain 
+```
+┌─────────────────────────Hexagon────────────────────────────┐
+│ ┌───────────────────────────────────────────────────────┐  │
+│ │  ┌─────────────────Pizzas Aggregate────────────────┐  │  │
+│ │  │                                                 │  │  │
+│ │  │                   ┌────────┐                    │  │  │
+│ │  │                   │ Pizza  │                    │  │  │
+│ │  │              ◎────│ -----  │                    │  │  │
+│ │  │                   │  Name  │                    │  │  │
+│ │  │                   └────────┘                    │  │  │
+│ │  │                        *                        │  │  │
+│ │  │                        ┃                        │  │  │
+│ │  │                        ▼                        │  │  │
+│ │  │                   ┌────────┐                    │  │  │
+│ │  │                   │Topping │                    │  │  │
+│ │  │                   │------- │                    │  │  │
+│ │  │                   │  Name  │                    │  │  │
+│ │  │                   └────────┘                    │  │  │
+│ │  │                                                 │  │  │
+│ │  │  * A Pizza is the head of the Pizzas aggregate  │  │  │
+│ │  │  * A Pizza is an entity                         │  │  │
+│ │  │  * A Pizza has a name                           │  │  │
+│ │  │  * A Pizza has many Toppings                    │  │  │
+│ │  │  * A Topping is a value object                  │  │  │
+│ │  │  * A Topping has a name                         │  │  │
+│ │  └─────────────────────────────────────────────────┘  │  │
+│ └───────────────────────────────────────────────────────┘  │
+└────────────────────────────────────────────────────────────┘
+                                         ◎── = Aggregate Head
+```
+
+
+
+
 
 # Domain Driven Design
 [Domain Driven Design](http://domainlanguage.com/ddd/reference/)
