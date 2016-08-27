@@ -34,6 +34,7 @@ In the interest of keeping the most simple of domains so that the surrounding de
 * A topping has a name, like "Pepperoni"
 
 Here's how we could draw that in UML:
+```
      ┌─────────┐
      │  Pizza  │ 
      │  -----  │ 
@@ -47,6 +48,7 @@ Here's how we could draw that in UML:
      │ ------- │ 
      │  Name   │
      └─────────┘
+```
 
 ## Jargon
 Here's some further things we can say from a DDD Perspective:
