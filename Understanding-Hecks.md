@@ -2,6 +2,7 @@
 
 I wish good ideas didn't have names.  As soon as we hear a name we think, "that's probably bullshit".  Or it's "too hard".  But no matter what we think about a good idea it is still a good idea. "Pizza", for instance, is a good idea.  Here's the way I might talk about a pizza and I bet you might too:
 
+```
 Me: I would like to order a pizza with pineapple and ham
 
 Pizza Guy: We have a Hawaiian pizza with those toppings, would you like that?
@@ -19,6 +20,7 @@ M: Okay, add onions.
 P: Will that be all?
 
 M: Yes, thanks.
+```
 
 That is not bullshit.  That is all about Pizza.  
 
