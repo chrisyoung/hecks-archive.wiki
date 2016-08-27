@@ -2,15 +2,15 @@
 
 I wish good ideas didn't have names.  As soon as we hear a name we think, "that's probably bullshit".  Or it's "too hard".  But no matter what we think about a good idea it is still a good idea. "Pizza", for instance, is a good idea.  Here's the way I might talk about a pizza and I bet you might too:
 
-I would like to order a pizza with pineaple and ham
-We have a Hawaiian pizza with those toppings, would you like that?
-What does that cost?
-$10.00
-Can I add Onion to that?
-Sure, toppings are $1 extra.
-Okay, add onions.
-Will that be all?
-Yes, thanks.
+Me: I would like to order a pizza with pineapple and ham
+Pizza Guy: We have a Hawaiian pizza with those toppings, would you like that?
+M: What does that cost?
+P: $10.00
+M: Can I add Onion to that?
+P: Sure, toppings are $1 extra.
+M: Okay, add onions.
+P: Will that be all?
+M: Yes, thanks.
 
 That is not bullshit.  That is all about Pizza.  
 
