@@ -1,4 +1,3 @@
-## Concepts for building your Domain
 The Hecks Domain Builder uses a small subset of patterns used in Domain Driven design.  Here's a very brief overview of those patterns and the implications of using them to describe your domain
 
 ### Aggregates
